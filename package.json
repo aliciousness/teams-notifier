@@ -1,7 +1,7 @@
 {
   "name": "teams-notifier",
   "version": "2.0.2",
-  "description": "Send messages to a teams channel by means of an incoming webhook",
+  "description": "Send messages to a Teams channel through Microsoft Teams Workflows (Power Automate)",
   "type": "module",
   "main": "index.js",
   "scripts": {
