@@ -1,9 +1,9 @@
 name: "MS Teams Notifier"
-description: "Send messages to a teams channel by means of an incoming webhook"
+description: "Send messages to a Teams channel through Microsoft Teams Workflows (Power Automate)"
 
 inputs:
-  webhook_url:
-    description: "The Microsoft Teams Incoming Webhook URL"
+  workflow_url:
+    description: "The HTTP POST URL of a Microsoft Teams Workflows (Power Automate) flow using the 'When a Teams webhook request is received' trigger. Store it as a secret."
     required: true
   message:
     description: "The message to send to Microsoft Teams"
